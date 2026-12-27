@@ -1,0 +1,15 @@
+[package]
+name = "duanna"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gpui = "0.3.0"
+gpui-component = "1.1.0"
+gpui-kit-assets = "1.1.0"
+# `runtime_shaders` compiles the Metal shaders at launch, so building does not
+# need Xcode's separate Metal Toolchain download.
+gpui_platform = { version = "0.3.0", features = ["font-kit", "runtime_shaders"] }
+
+[dev-dependencies]
+gpui = { version = "0.3.0", features = ["test-support"] }
