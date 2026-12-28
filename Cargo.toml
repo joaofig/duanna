@@ -9,7 +9,7 @@ gpui-component = "1.1.0"
 gpui-kit-assets = "1.1.0"
 # `runtime_shaders` compiles the Metal shaders at launch, so building does not
 # need Xcode's separate Metal Toolchain download.
-gpui_platform = { version = "0.3.0", features = ["font-kit", "runtime_shaders"] }
+gpui_platform = { version = "0.3.0", features = ["font-kit", "runtime_shaders", "wayland", "x11"] }
 
 [dev-dependencies]
 gpui = { version = "0.3.0", features = ["test-support"] }
